@@ -12,7 +12,7 @@ Open Tab in Profile is a Chrome extension that sends the current tab, or several
 
 ## What data the extension touches, and why
 
-**Tab URLs.** When you choose a destination profile or Incognito, the extension reads the URL of the current tab (and any additional tabs you've shift-selected) so it can reopen those exact pages in the destination profile. These URLs are passed only to the local helper program on your machine, which opens them with Chrome's own `open` command. They are never sent anywhere else.
+**Tab URLs.** When you choose a destination profile or Incognito, the extension reads the URL of the current tab (and any additional tabs you've shift-selected) so it can reopen those exact pages in the destination profile. These URLs are passed only to the local helper program on your machine, which opens them in Chrome on your computer. They are never sent anywhere else.
 
 **Profile list.** The local helper reads Chrome's own profile list (profile names and, if available, the profile picture already cached by Chrome for a signed-in Google account) so the extension can show you which profiles you can send a tab to. This stays on your machine.
 

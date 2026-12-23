@@ -1,0 +1,2 @@
+# cmd.exe expects CRLF, also in the ZIP download from GitHub.
+*.cmd text eol=crlf
